@@ -11,7 +11,7 @@ bootstrap_project_paths(__file__)
 # --- END TEMP PATH PATCH ---
 
 # Now safely import internal modules
-from src.utils.config_loader import load_env_and_get
+from src.utils.config_loader import jdbc_url_from_env, load_env_and_get
 from src.connections.db_connections import spark_session_for_JDBC
 
 # Load .env and test connection
@@ -22,7 +22,7 @@ spark = spark_session_for_JDBC()
 try:
     test_df = spark.read \
         .format("jdbc") \
-        .option("url", f"jdbc:mysql://{load_env_and_get('DB_HOST')}:{load_env_and_get('DB_PORT')}/{load_env_and_get('DB_NAME')}") \
+        .option("url", jdbc_url_from_env()) \
         .option("driver", "com.mysql.cj.jdbc.Driver") \
         .option("dbtable", "(SELECT 1) AS test") \
         .option("user", load_env_and_get("DB_USERNAME")) \

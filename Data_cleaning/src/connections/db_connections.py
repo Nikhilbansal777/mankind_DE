@@ -26,21 +26,19 @@ def _find_env_path(start_file: Path, max_up: int = 8) -> Path:
 
 def _require_java_home() -> None:
     """
-    Team-safe: require JAVA_HOME. Do not mutate env. Fail fast if invalid.
+    Require JAVA_HOME. Accept bin/java (macOS/Linux) and bin/java.exe (Windows).
     """
     jh = os.environ.get("JAVA_HOME")
     if not jh:
         raise RuntimeError(
-            "JAVA_HOME is not set. Set JAVA_HOME to your JDK11 folder and add %JAVA_HOME%\\bin to PATH.\n"
-            "Example (PowerShell):\n"
-            "  $env:JAVA_HOME='C:\\Program Files\\Java\\jdk-11'\n"
-            "  $env:PATH=\"$env:JAVA_HOME\\bin;$env:PATH\""
+            "JAVA_HOME is not set. Point it at a JDK folder "
+            "(the one that contains bin/java, or bin/java.exe on Windows)."
         )
-    java_exe = Path(jh) / "bin" / "java.exe"
-    if not java_exe.exists():
+    candidates = [Path(jh) / "bin" / "java", Path(jh) / "bin" / "java.exe"]
+    if not any(path.exists() for path in candidates):
         raise RuntimeError(
-            f"JAVA_HOME is set to '{jh}', but '{java_exe}' does not exist.\n"
-            "Point JAVA_HOME to the actual JDK folder (not JRE) that contains bin\\java.exe."
+            f"JAVA_HOME is set to '{jh}', but neither bin/java nor bin/java.exe exists there.\n"
+            "Point JAVA_HOME at the JDK folder, not a JRE."
         )
 
 def _resolve_jar_from_env(env_path: Path) -> tuple[str, str]:

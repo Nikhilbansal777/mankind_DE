@@ -5,7 +5,9 @@ from dotenv import load_dotenv
 # Load environment variables
 load_dotenv()
 
-jdbc_url = f"jdbc:mysql://{os.getenv('DB_HOST')}:{os.getenv('DB_PORT')}/{os.getenv('DB_NAME')}"
+jdbc_url = os.getenv("DB_URL") or (
+    f"jdbc:mysql://{os.getenv('DB_HOST')}:{os.getenv('DB_PORT')}/{os.getenv('DB_NAME')}?sslMode=REQUIRED"
+)
 properties = {
     "user": os.getenv("DB_USERNAME"),
     "password": os.getenv("DB_PASSWORD"),

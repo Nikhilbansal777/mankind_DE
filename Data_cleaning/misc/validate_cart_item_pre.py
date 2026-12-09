@@ -14,7 +14,7 @@ bootstrap_project_paths(__file__)
 # --- End bootstrapping ---
 
 from src.connections.db_connections import spark_session_for_JDBC
-from src.utils.config_loader import load_env_and_get
+from src.utils.config_loader import jdbc_url_from_env, load_env_and_get
 from src.utils.path_utils import get_local_output_path
 from src.utils.path_utils import get_validation_report_path
 
@@ -25,7 +25,7 @@ def validate_cart_item_pre():
     load_env_and_get()
     spark = spark_session_for_JDBC()
 
-    jdbc_url = f"jdbc:mysql://{os.getenv('DB_HOST')}:{os.getenv('DB_PORT')}/{os.getenv('DB_NAME')}"
+    jdbc_url = jdbc_url_from_env()
     props = {
         "user": os.getenv("DB_USERNAME"),
         "password": os.getenv("DB_PASSWORD"),
