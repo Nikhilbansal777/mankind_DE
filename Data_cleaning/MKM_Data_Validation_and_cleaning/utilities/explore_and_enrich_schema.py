@@ -13,7 +13,7 @@ if project_root not in sys.path:
 from project_bootstrap import bootstrap_project_paths
 bootstrap_project_paths(__file__)
 
-from src.utils.config_loader import load_env_and_get
+from src.utils.config_loader import jdbc_url_from_env, load_env_and_get
 from src.connections.db_connections import spark_session_for_JDBC
 
 def get_spark() -> SparkSession:
@@ -86,7 +86,7 @@ def main():
     load_env_and_get()
 
     spark = get_spark()
-    jdbc_url = f"jdbc:mysql://{os.getenv('DB_HOST')}:{os.getenv('DB_PORT')}/{os.getenv('DB_NAME')}"
+    jdbc_url = jdbc_url_from_env()
     props = {
         "user": os.getenv("DB_USERNAME"),
         "password": os.getenv("DB_PASSWORD"),

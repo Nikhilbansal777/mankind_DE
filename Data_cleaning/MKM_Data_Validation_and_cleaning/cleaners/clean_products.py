@@ -11,18 +11,17 @@ if project_root not in sys.path:
     sys.path.insert(0, project_root)
 
 # --- Load custom utilities and .env ---
-from src.utils.config_loader import load_env_and_get
-from src.utils.path_utils import get_local_output_path
+from src.utils.config_loader import jdbc_url_from_env, load_env_and_get
+from src.utils.path_utils import get_local_output_path, get_project_root
 from MKM_Data_Validation_and_cleaning.metadata.schema_validator import validate_schema
 from src.utils.cleaning_rules import clean_string, clean_timestamp_str
 
 # --- Fetch DB credentials securely ---
-db_host = load_env_and_get("DB_HOST")
-db_port = load_env_and_get("DB_PORT")
-db_name = load_env_and_get("DB_NAME")
 db_user = load_env_and_get("DB_USERNAME")
 db_password = load_env_and_get("DB_PASSWORD")
 jdbc_driver = load_env_and_get("JDBC_PATH")
+if jdbc_driver and not os.path.isabs(jdbc_driver):
+    jdbc_driver = os.path.abspath(os.path.join(get_project_root(), jdbc_driver))
 
 print(f"[DEBUG] JDBC driver path resolved: {jdbc_driver}")
 
@@ -34,7 +33,7 @@ spark = SparkSession.builder \
 print("[INFO] Spark session created")
 
 # --- JDBC Config ---
-jdbc_url = f"jdbc:mysql://{db_host}:{db_port}/{db_name}"
+jdbc_url = jdbc_url_from_env()
 table_name = "products"
 properties = {
     "user": db_user,

@@ -50,6 +50,23 @@ def load_env_and_get(key: str = None, default=None, filename=".env", max_depth=6
         return os.getenv(key, default) if key else False
 
 
+def jdbc_url_from_env() -> str:
+    """
+    JDBC URL for Spark. Uses DB_URL from .env when set, so SSL flags stay with the connection.
+    Falls back to host/port/name and forces sslMode=REQUIRED for Aiven.
+    Call only after load_env_and_get() or load_dotenv().
+    """
+    url = os.getenv("DB_URL")
+    if url:
+        return url
+    host = os.getenv("DB_HOST")
+    port = os.getenv("DB_PORT")
+    name = os.getenv("DB_NAME")
+    if not (host and port and name):
+        raise RuntimeError("Set DB_URL, or DB_HOST, DB_PORT, and DB_NAME, in .env")
+    return f"jdbc:mysql://{host}:{port}/{name}?sslMode=REQUIRED"
+
+
 
 
 

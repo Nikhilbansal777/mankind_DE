@@ -14,7 +14,7 @@ if project_root not in sys.path:
 from project_bootstrap import bootstrap_project_paths
 bootstrap_project_paths(__file__)
 
-from src.utils.config_loader import load_env_and_get
+from src.utils.config_loader import jdbc_url_from_env, load_env_and_get
 from src.utils.path_utils import get_project_root
 
 # --- Bookmark config ---
@@ -74,13 +74,10 @@ def clean_cart_item():
         spark = build_local_spark(jdbc_path_abs)
 
         # Step 3: JDBC connection details from env (already loaded above)
-        db_host = load_env_and_get("DB_HOST", raise_if_not_found=True)
-        db_port = load_env_and_get("DB_PORT", raise_if_not_found=True)
-        db_name = load_env_and_get("DB_NAME", raise_if_not_found=True)
-        db_user = load_env_and_get("DB_USERNAME", raise_if_not_found=True)
+        load_env_and_get("DB_USERNAME", raise_if_not_found=True)
+        db_user = os.getenv("DB_USERNAME")
         db_pass = load_env_and_get("DB_PASSWORD", raise_if_not_found=True)
-
-        jdbc_url = f"jdbc:mysql://{db_host}:{db_port}/{db_name}"
+        jdbc_url = jdbc_url_from_env()
         props = {
             "user": db_user,
             "password": db_pass,
