@@ -206,6 +206,13 @@ tables:
       create_time: TimestampType
       update_time: TimestampType
       active: BooleanType
+    mask_columns:
+      email: email
+      first_name: name
+      last_name: name
+      username: name
+      keycloak_id: last4
+      profile_picture_url: redact
   wishlist:
     rename_columns:
       id: wishlist_id

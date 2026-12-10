@@ -79,7 +79,44 @@ def clean_dataframe_with_rules(df: DataFrame, rules: dict) -> DataFrame:
     for expr in rules.get("filters", []):
         cleaned_df = cleaned_df.filter(expr)
 
+    # Mask PII last so renames and casts are already applied.
+    cleaned_df = mask_columns(cleaned_df, rules.get("mask_columns") or {})
+
     return cleaned_df
+
+
+def mask_columns(df: DataFrame, mask_map: dict) -> DataFrame:
+    """Apply named mask styles. Unknown columns are skipped."""
+    if not mask_map:
+        return df
+    masked = df
+    for col_name, kind in mask_map.items():
+        if col_name not in masked.columns:
+            continue
+        masked = masked.withColumn(col_name, _mask_expr(col_name, str(kind)))
+    return masked
+
+
+def _mask_expr(col_name: str, kind: str):
+    raw = F.col(col_name)
+    text = F.trim(raw.cast("string"))
+    empty = raw.isNull() | (text == "")
+    if kind == "email":
+        local = F.split(text, "@").getItem(0)
+        domain = F.split(text, "@").getItem(1)
+        masked = F.concat(F.substring(local, 1, 1), F.lit("***@"), domain)
+        return F.when(empty, raw).when(text.contains("@"), masked).otherwise(F.lit("***"))
+    if kind == "name":
+        return F.when(empty, raw).otherwise(
+            F.concat(F.upper(F.substring(text, 1, 1)), F.lit("***"))
+        )
+    if kind == "last4":
+        return F.when(empty, raw).otherwise(
+            F.concat(F.lit("***"), F.substring(text, -4, 4))
+        )
+    if kind == "redact":
+        return F.when(empty, raw).otherwise(F.lit("***"))
+    return raw
 
 def _default_cleaning_yaml_path():
     # Prefer the Data_cleaning/config location
