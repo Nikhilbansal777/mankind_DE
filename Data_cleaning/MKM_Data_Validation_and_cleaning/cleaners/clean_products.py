@@ -1,9 +1,8 @@
 import sys
 import os
-import pandas as pd
 from pyspark.sql import SparkSession
-from pyspark.sql.functions import col, udf
-from pyspark.sql.types import StringType, TimestampType
+from pyspark.sql.functions import col, trim
+from pyspark.sql.types import TimestampType
 
 # --- TEMP: ensure src/ and project root is in sys.path ---
 project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -14,7 +13,6 @@ if project_root not in sys.path:
 from src.utils.config_loader import jdbc_url_from_env, load_env_and_get
 from src.utils.path_utils import get_local_output_path, get_project_root
 from MKM_Data_Validation_and_cleaning.metadata.schema_validator import validate_schema
-from src.utils.cleaning_rules import clean_string, clean_timestamp_str
 
 # --- Fetch DB credentials securely ---
 db_user = load_env_and_get("DB_USERNAME")
@@ -77,21 +75,16 @@ def clean_products():
         # print(f"[SCHEMA VALIDATION] {table_name}: PASSED")
 
         # --- Peek at timestamps ---
-        pdf = df.select("created_at", "updated_at").toPandas()
-        print("[PRE-CLEAN] created_at sample:", pdf["created_at"].dropna().astype(str).unique()[:10])
-        print("[PRE-CLEAN] updated_at sample:", pdf["updated_at"].dropna().astype(str).unique()[:10])
+        print("[PRE-CLEAN] timestamp sample:")
+        df.select("created_at", "updated_at").show(5, truncate=False)
 
-        # --- Register UDFs ---
-        clean_str_udf = udf(clean_string, StringType())
-        clean_ts_udf = udf(clean_timestamp_str, StringType())
-
-        # --- Apply cleaning ---
+        # Trim text in Spark. Timestamps from JDBC are already timestamp-typed.
         cleaned_df = df \
-            .withColumn("brand", clean_str_udf(col("brand"))) \
-            .withColumn("model", clean_str_udf(col("model"))) \
-            .withColumn("name", clean_str_udf(col("name"))) \
-            .withColumn("created_at", clean_ts_udf(col("created_at")).cast(TimestampType())) \
-            .withColumn("updated_at", clean_ts_udf(col("updated_at")).cast(TimestampType()))
+            .withColumn("brand", trim(col("brand"))) \
+            .withColumn("model", trim(col("model"))) \
+            .withColumn("name", trim(col("name"))) \
+            .withColumn("created_at", col("created_at").cast(TimestampType())) \
+            .withColumn("updated_at", col("updated_at").cast(TimestampType()))
 
         # --- Write output locally ---
         output_path = os.path.join(get_local_output_path("cleaned"), "products_cleaned.parquet")

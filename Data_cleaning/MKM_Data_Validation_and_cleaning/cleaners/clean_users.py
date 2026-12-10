@@ -3,7 +3,7 @@ import os, sys
 from datetime import datetime, timezone
 
 # bootstrap
-project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
+project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 if project_root not in sys.path:
     sys.path.insert(0, project_root)
 from project_bootstrap import bootstrap_project_paths

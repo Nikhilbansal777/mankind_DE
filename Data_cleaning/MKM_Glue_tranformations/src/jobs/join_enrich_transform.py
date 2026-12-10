@@ -12,6 +12,7 @@ bootstrap_project_paths(__file__)
 
 # Step 3: Imports
 from src.connections.db_connections import spark_session_for_JDBC
+from src.utils.cleaning_rules import mask_columns
 from pyspark.sql.functions import col, coalesce
 
 # Step 4: Start Spark session
@@ -34,6 +35,12 @@ df_products = df_products.withColumnRenamed("id", "product_id") \
 df_users = df_users.withColumnRenamed("id", "user_id") \
                    .withColumnRenamed("name", "user_name") \
                    .withColumnRenamed("email", "user_email")
+df_users = mask_columns(df_users, {
+    "user_email": "email",
+    "user_name": "name",
+    "first_name": "name",
+    "last_name": "name",
+})
 
 df_wishlist = df_wishlist.withColumnRenamed("id", "wishlist_id") \
                          .withColumnRenamed("name", "wishlist_name") \
