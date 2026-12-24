@@ -1,0 +1,1104 @@
+cart_id,cart_date,user_id,product_id,product_name,category,quantity,unit_price,purchased,line_value,abandoned,revenue,abandoned_value,cart_status
+C0045,2026-11-01,U235,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0051,2026-11-01,U283,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0060,2026-11-01,U350,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,partial
+C0060,2026-11-01,U350,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,partial
+C0060,2026-11-01,U350,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0090,2026-11-01,U051,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0096,2026-11-01,U180,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0096,2026-11-01,U180,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0117,2026-11-01,U021,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0117,2026-11-01,U021,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0173,2026-11-01,U142,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0173,2026-11-01,U142,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0199,2026-11-01,U218,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0216,2026-11-01,U100,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0226,2026-11-01,U179,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0230,2026-11-01,U105,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0257,2026-11-01,U332,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0262,2026-11-01,U011,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,partial
+C0262,2026-11-01,U011,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,partial
+C0262,2026-11-01,U011,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,partial
+C0292,2026-11-01,U145,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0302,2026-11-01,U201,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0390,2026-11-01,U204,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0404,2026-11-01,U202,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0454,2026-11-01,U146,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0472,2026-11-01,U008,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0489,2026-11-01,U282,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0493,2026-11-01,U149,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0555,2026-11-01,U242,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0610,2026-11-01,U238,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0649,2026-11-01,U291,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,partial
+C0649,2026-11-01,U291,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0649,2026-11-01,U291,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,partial
+C0661,2026-11-01,U151,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0682,2026-11-01,U250,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0682,2026-11-01,U250,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0692,2026-11-01,U060,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,partial
+C0692,2026-11-01,U060,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,partial
+C0692,2026-11-01,U060,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0743,2026-11-01,U166,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0743,2026-11-01,U166,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0041,2026-11-02,U071,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0041,2026-11-02,U071,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0064,2026-11-02,U215,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0069,2026-11-02,U294,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0069,2026-11-02,U294,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0079,2026-11-02,U068,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0112,2026-11-02,U111,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0136,2026-11-02,U323,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0235,2026-11-02,U179,P06,CloudSphere Accelerator,Data Center,1,2100,1,2100,0,2100,0,completed
+C0332,2026-11-02,U095,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0349,2026-11-02,U159,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0354,2026-11-02,U257,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0354,2026-11-02,U257,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0355,2026-11-02,U119,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0355,2026-11-02,U119,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0364,2026-11-02,U264,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0430,2026-11-02,U090,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0430,2026-11-02,U090,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0444,2026-11-02,U073,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0448,2026-11-02,U085,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0448,2026-11-02,U085,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0462,2026-11-02,U023,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0486,2026-11-02,U109,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0545,2026-11-02,U256,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0570,2026-11-02,U267,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0571,2026-11-02,U075,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0619,2026-11-02,U109,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0619,2026-11-02,U109,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0632,2026-11-02,U254,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,partial
+C0632,2026-11-02,U254,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0736,2026-11-02,U303,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0742,2026-11-02,U220,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0762,2026-11-02,U241,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0777,2026-11-02,U160,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0790,2026-11-02,U182,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0790,2026-11-02,U182,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0798,2026-11-02,U289,P06,CloudSphere Accelerator,Data Center,1,2100,1,2100,0,2100,0,completed
+C0021,2026-11-03,U007,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0021,2026-11-03,U007,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0080,2026-11-03,U293,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0102,2026-11-03,U107,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0102,2026-11-03,U107,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0111,2026-11-03,U265,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0157,2026-11-03,U024,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0198,2026-11-03,U147,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0215,2026-11-03,U091,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0259,2026-11-03,U007,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0276,2026-11-03,U254,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0327,2026-11-03,U048,P02,ThunderCore AI GPU,GPUs,1,9500,1,9500,0,9500,0,completed
+C0398,2026-11-03,U271,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0475,2026-11-03,U312,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0499,2026-11-03,U099,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0499,2026-11-03,U099,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0519,2026-11-03,U202,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0523,2026-11-03,U147,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0530,2026-11-03,U053,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0596,2026-11-03,U086,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0596,2026-11-03,U086,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0602,2026-11-03,U101,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0602,2026-11-03,U101,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0602,2026-11-03,U101,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0636,2026-11-03,U290,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0654,2026-11-03,U177,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0654,2026-11-03,U177,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0678,2026-11-03,U279,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0688,2026-11-03,U120,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0053,2026-11-04,U188,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0091,2026-11-04,U227,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,partial
+C0091,2026-11-04,U227,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0100,2026-11-04,U294,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0123,2026-11-04,U225,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0148,2026-11-04,U238,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0181,2026-11-04,U279,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0196,2026-11-04,U044,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0219,2026-11-04,U133,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0221,2026-11-04,U259,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0258,2026-11-04,U276,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0258,2026-11-04,U276,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0258,2026-11-04,U276,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0271,2026-11-04,U150,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,partial
+C0271,2026-11-04,U150,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0271,2026-11-04,U150,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0277,2026-11-04,U172,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0277,2026-11-04,U172,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0284,2026-11-04,U281,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0284,2026-11-04,U281,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0297,2026-11-04,U173,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0297,2026-11-04,U173,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0312,2026-11-04,U055,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0317,2026-11-04,U194,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0317,2026-11-04,U194,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0317,2026-11-04,U194,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0382,2026-11-04,U229,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0408,2026-11-04,U111,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0436,2026-11-04,U189,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0621,2026-11-04,U260,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0623,2026-11-04,U188,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0642,2026-11-04,U332,P06,CloudSphere Accelerator,Data Center,1,2100,1,2100,0,2100,0,completed
+C0655,2026-11-04,U252,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0666,2026-11-04,U082,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0769,2026-11-04,U160,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0769,2026-11-04,U160,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0030,2026-11-05,U278,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0030,2026-11-05,U278,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,partial
+C0030,2026-11-05,U278,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0039,2026-11-05,U103,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0159,2026-11-05,U249,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0159,2026-11-05,U249,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0185,2026-11-05,U230,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0241,2026-11-05,U191,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0282,2026-11-05,U211,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0303,2026-11-05,U020,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0358,2026-11-05,U239,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0432,2026-11-05,U336,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0456,2026-11-05,U081,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0474,2026-11-05,U168,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0496,2026-11-05,U266,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0503,2026-11-05,U160,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,partial
+C0503,2026-11-05,U160,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,partial
+C0529,2026-11-05,U073,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0556,2026-11-05,U216,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0595,2026-11-05,U099,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0604,2026-11-05,U084,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0639,2026-11-05,U137,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0646,2026-11-05,U098,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0706,2026-11-05,U055,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0707,2026-11-05,U307,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0707,2026-11-05,U307,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0710,2026-11-05,U122,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0763,2026-11-05,U346,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0767,2026-11-05,U108,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0780,2026-11-05,U271,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0780,2026-11-05,U271,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0063,2026-11-06,U228,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0063,2026-11-06,U228,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0124,2026-11-06,U027,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0149,2026-11-06,U236,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0179,2026-11-06,U289,P06,CloudSphere Accelerator,Data Center,1,2100,1,2100,0,2100,0,partial
+C0179,2026-11-06,U289,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,partial
+C0201,2026-11-06,U153,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0231,2026-11-06,U005,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0252,2026-11-06,U106,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0252,2026-11-06,U106,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0308,2026-11-06,U331,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0308,2026-11-06,U331,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0339,2026-11-06,U278,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0339,2026-11-06,U278,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0412,2026-11-06,U143,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0416,2026-11-06,U092,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0416,2026-11-06,U092,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,partial
+C0416,2026-11-06,U092,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0424,2026-11-06,U308,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0424,2026-11-06,U308,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0438,2026-11-06,U318,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,partial
+C0438,2026-11-06,U318,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0450,2026-11-06,U346,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,partial
+C0450,2026-11-06,U346,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,partial
+C0492,2026-11-06,U211,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0518,2026-11-06,U347,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0541,2026-11-06,U111,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0541,2026-11-06,U111,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0574,2026-11-06,U252,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0603,2026-11-06,U279,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,partial
+C0603,2026-11-06,U279,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0664,2026-11-06,U003,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0704,2026-11-06,U225,P06,CloudSphere Accelerator,Data Center,1,2100,1,2100,0,2100,0,completed
+C0716,2026-11-06,U259,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,partial
+C0716,2026-11-06,U259,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0782,2026-11-06,U317,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,partial
+C0782,2026-11-06,U317,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,partial
+C0794,2026-11-06,U325,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,partial
+C0794,2026-11-06,U325,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,partial
+C0020,2026-11-07,U010,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0054,2026-11-07,U206,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0095,2026-11-07,U235,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0203,2026-11-07,U151,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0203,2026-11-07,U151,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0224,2026-11-07,U257,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0242,2026-11-07,U133,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0254,2026-11-07,U113,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0288,2026-11-07,U142,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0324,2026-11-07,U117,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,partial
+C0324,2026-11-07,U117,P04,QuantumMind Systems,AI Systems,1,149000,1,149000,0,149000,0,partial
+C0343,2026-11-07,U224,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0343,2026-11-07,U224,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0373,2026-11-07,U048,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0373,2026-11-07,U048,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0415,2026-11-07,U104,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0427,2026-11-07,U239,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0464,2026-11-07,U163,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0483,2026-11-07,U334,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0483,2026-11-07,U334,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0483,2026-11-07,U334,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,partial
+C0526,2026-11-07,U034,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,partial
+C0526,2026-11-07,U034,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,partial
+C0526,2026-11-07,U034,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,partial
+C0563,2026-11-07,U208,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,partial
+C0563,2026-11-07,U208,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0563,2026-11-07,U208,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0564,2026-11-07,U109,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0564,2026-11-07,U109,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0580,2026-11-07,U345,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0591,2026-11-07,U292,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0605,2026-11-07,U082,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0605,2026-11-07,U082,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0617,2026-11-07,U141,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0629,2026-11-07,U105,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0629,2026-11-07,U105,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0641,2026-11-07,U308,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0660,2026-11-07,U259,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0751,2026-11-07,U283,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0753,2026-11-07,U265,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0756,2026-11-07,U145,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0758,2026-11-07,U336,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0027,2026-11-08,U030,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0027,2026-11-08,U030,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0027,2026-11-08,U030,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0028,2026-11-08,U078,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0040,2026-11-08,U028,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0044,2026-11-08,U229,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0062,2026-11-08,U048,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,partial
+C0062,2026-11-08,U048,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0062,2026-11-08,U048,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0068,2026-11-08,U108,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0068,2026-11-08,U108,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,partial
+C0139,2026-11-08,U327,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0140,2026-11-08,U001,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0140,2026-11-08,U001,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0176,2026-11-08,U078,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0193,2026-11-08,U097,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0244,2026-11-08,U098,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0266,2026-11-08,U168,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0325,2026-11-08,U171,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0325,2026-11-08,U171,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0340,2026-11-08,U024,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0365,2026-11-08,U145,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0365,2026-11-08,U145,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0403,2026-11-08,U072,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0517,2026-11-08,U233,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0677,2026-11-08,U269,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,partial
+C0677,2026-11-08,U269,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,partial
+C0677,2026-11-08,U269,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0759,2026-11-08,U154,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0783,2026-11-08,U349,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0797,2026-11-08,U220,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0035,2026-11-09,U085,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0109,2026-11-09,U041,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0121,2026-11-09,U177,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0129,2026-11-09,U071,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0153,2026-11-09,U124,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0194,2026-11-09,U005,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0255,2026-11-09,U045,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0261,2026-11-09,U209,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0298,2026-11-09,U137,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0318,2026-11-09,U100,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0320,2026-11-09,U149,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,partial
+C0320,2026-11-09,U149,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0345,2026-11-09,U249,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0352,2026-11-09,U033,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0376,2026-11-09,U347,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0428,2026-11-09,U226,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0467,2026-11-09,U085,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0469,2026-11-09,U214,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0470,2026-11-09,U208,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0470,2026-11-09,U208,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0478,2026-11-09,U325,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0478,2026-11-09,U325,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0498,2026-11-09,U108,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0514,2026-11-09,U239,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0540,2026-11-09,U345,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0581,2026-11-09,U135,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0581,2026-11-09,U135,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0613,2026-11-09,U055,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0614,2026-11-09,U042,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0614,2026-11-09,U042,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0671,2026-11-09,U304,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0696,2026-11-09,U316,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0700,2026-11-09,U254,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0800,2026-11-09,U067,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0010,2026-11-10,U331,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0013,2026-11-10,U068,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0016,2026-11-10,U046,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0016,2026-11-10,U046,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0075,2026-11-10,U290,P04,QuantumMind Systems,AI Systems,1,149000,1,149000,0,149000,0,completed
+C0078,2026-11-10,U157,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0170,2026-11-10,U154,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,partial
+C0170,2026-11-10,U154,P07,NeuraX Processor,AI Hardware,1,12000,1,12000,0,12000,0,partial
+C0177,2026-11-10,U209,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0177,2026-11-10,U209,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0184,2026-11-10,U285,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0217,2026-11-10,U126,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0245,2026-11-10,U338,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,partial
+C0245,2026-11-10,U338,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,partial
+C0245,2026-11-10,U338,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,partial
+C0253,2026-11-10,U094,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0263,2026-11-10,U192,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0273,2026-11-10,U103,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0300,2026-11-10,U051,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0306,2026-11-10,U288,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0366,2026-11-10,U037,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0391,2026-11-10,U290,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0399,2026-11-10,U210,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0420,2026-11-10,U271,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0445,2026-11-10,U256,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0445,2026-11-10,U256,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0471,2026-11-10,U046,P06,CloudSphere Accelerator,Data Center,1,2100,1,2100,0,2100,0,partial
+C0471,2026-11-10,U046,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0533,2026-11-10,U235,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0573,2026-11-10,U029,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0577,2026-11-10,U002,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0577,2026-11-10,U002,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0659,2026-11-10,U168,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0659,2026-11-10,U168,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0662,2026-11-10,U281,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,partial
+C0662,2026-11-10,U281,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0718,2026-11-10,U344,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0741,2026-11-10,U017,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0792,2026-11-10,U167,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,partial
+C0792,2026-11-10,U167,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0029,2026-11-11,U132,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0076,2026-11-11,U234,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0119,2026-11-11,U344,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0135,2026-11-11,U265,P06,CloudSphere Accelerator,Data Center,1,2100,1,2100,0,2100,0,completed
+C0155,2026-11-11,U263,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0206,2026-11-11,U169,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,partial
+C0206,2026-11-11,U169,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,partial
+C0206,2026-11-11,U169,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0251,2026-11-11,U165,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0251,2026-11-11,U165,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0270,2026-11-11,U211,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0283,2026-11-11,U334,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,partial
+C0283,2026-11-11,U334,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,partial
+C0293,2026-11-11,U071,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0293,2026-11-11,U071,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0305,2026-11-11,U011,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0305,2026-11-11,U011,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0315,2026-11-11,U190,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0409,2026-11-11,U201,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,partial
+C0409,2026-11-11,U201,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,partial
+C0434,2026-11-11,U094,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0442,2026-11-11,U200,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0479,2026-11-11,U230,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0488,2026-11-11,U102,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0575,2026-11-11,U332,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0579,2026-11-11,U100,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0579,2026-11-11,U100,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0650,2026-11-11,U070,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0673,2026-11-11,U069,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0740,2026-11-11,U329,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0749,2026-11-11,U296,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0024,2026-11-12,U007,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0024,2026-11-12,U007,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0042,2026-11-12,U260,P02,ThunderCore AI GPU,GPUs,1,9500,1,9500,0,9500,0,completed
+C0058,2026-11-12,U098,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0106,2026-11-12,U325,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0106,2026-11-12,U325,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0126,2026-11-12,U022,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0147,2026-11-12,U255,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0171,2026-11-12,U103,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0171,2026-11-12,U103,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0171,2026-11-12,U103,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0232,2026-11-12,U143,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0232,2026-11-12,U143,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0333,2026-11-12,U301,P02,ThunderCore AI GPU,GPUs,1,9500,1,9500,0,9500,0,completed
+C0367,2026-11-12,U289,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0367,2026-11-12,U289,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0367,2026-11-12,U289,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0384,2026-11-12,U091,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0400,2026-11-12,U162,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0437,2026-11-12,U170,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0441,2026-11-12,U123,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0487,2026-11-12,U316,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0501,2026-11-12,U275,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0501,2026-11-12,U275,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0536,2026-11-12,U057,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0561,2026-11-12,U037,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,partial
+C0561,2026-11-12,U037,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0561,2026-11-12,U037,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0567,2026-11-12,U074,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0640,2026-11-12,U204,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0658,2026-11-12,U159,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0701,2026-11-12,U273,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0773,2026-11-12,U339,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0788,2026-11-12,U313,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0791,2026-11-12,U313,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0008,2026-11-13,U344,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0085,2026-11-13,U188,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0101,2026-11-13,U137,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0192,2026-11-13,U116,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0192,2026-11-13,U116,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0202,2026-11-13,U169,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0227,2026-11-13,U003,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0269,2026-11-13,U100,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0272,2026-11-13,U180,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0299,2026-11-13,U191,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0299,2026-11-13,U191,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0310,2026-11-13,U288,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0310,2026-11-13,U288,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0435,2026-11-13,U334,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0455,2026-11-13,U094,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0457,2026-11-13,U105,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0505,2026-11-13,U116,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0505,2026-11-13,U116,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0525,2026-11-13,U174,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0525,2026-11-13,U174,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0525,2026-11-13,U174,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0560,2026-11-13,U193,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0600,2026-11-13,U269,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0607,2026-11-13,U186,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0620,2026-11-13,U134,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0645,2026-11-13,U121,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0652,2026-11-13,U126,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0679,2026-11-13,U096,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0714,2026-11-13,U104,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0725,2026-11-13,U063,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0730,2026-11-13,U295,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0730,2026-11-13,U295,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0772,2026-11-13,U342,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0009,2026-11-14,U299,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0009,2026-11-14,U299,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0009,2026-11-14,U299,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0036,2026-11-14,U315,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0065,2026-11-14,U159,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0105,2026-11-14,U049,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0158,2026-11-14,U171,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0161,2026-11-14,U075,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0197,2026-11-14,U087,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0209,2026-11-14,U113,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0238,2026-11-14,U284,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0268,2026-11-14,U211,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0287,2026-11-14,U119,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0301,2026-11-14,U024,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0304,2026-11-14,U227,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0344,2026-11-14,U274,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0344,2026-11-14,U274,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0449,2026-11-14,U112,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0458,2026-11-14,U072,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,partial
+C0458,2026-11-14,U072,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0480,2026-11-14,U092,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0480,2026-11-14,U092,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0522,2026-11-14,U306,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0522,2026-11-14,U306,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0572,2026-11-14,U186,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0572,2026-11-14,U186,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0584,2026-11-14,U063,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0584,2026-11-14,U063,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0584,2026-11-14,U063,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0635,2026-11-14,U283,P02,ThunderCore AI GPU,GPUs,1,9500,1,9500,0,9500,0,completed
+C0686,2026-11-14,U097,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0686,2026-11-14,U097,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,partial
+C0686,2026-11-14,U097,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0728,2026-11-14,U178,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0728,2026-11-14,U178,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0744,2026-11-14,U064,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0744,2026-11-14,U064,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0764,2026-11-14,U340,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0776,2026-11-14,U248,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0776,2026-11-14,U248,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,partial
+C0796,2026-11-14,U133,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0003,2026-11-15,U055,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0006,2026-11-15,U053,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0046,2026-11-15,U112,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0077,2026-11-15,U112,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0104,2026-11-15,U255,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0108,2026-11-15,U195,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0108,2026-11-15,U195,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0116,2026-11-15,U304,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0120,2026-11-15,U257,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0163,2026-11-15,U180,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0188,2026-11-15,U317,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0190,2026-11-15,U181,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0228,2026-11-15,U345,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0228,2026-11-15,U345,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0243,2026-11-15,U049,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0296,2026-11-15,U099,P07,NeuraX Processor,AI Hardware,1,12000,1,12000,0,12000,0,completed
+C0296,2026-11-15,U099,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0353,2026-11-15,U101,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0363,2026-11-15,U172,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0375,2026-11-15,U046,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0375,2026-11-15,U046,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0402,2026-11-15,U329,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0402,2026-11-15,U329,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0431,2026-11-15,U109,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0477,2026-11-15,U134,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0477,2026-11-15,U134,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0512,2026-11-15,U134,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0512,2026-11-15,U134,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,partial
+C0512,2026-11-15,U134,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0528,2026-11-15,U181,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0528,2026-11-15,U181,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0542,2026-11-15,U165,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,partial
+C0542,2026-11-15,U165,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0547,2026-11-15,U323,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0547,2026-11-15,U323,P07,NeuraX Processor,AI Hardware,1,12000,1,12000,0,12000,0,partial
+C0569,2026-11-15,U256,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0637,2026-11-15,U268,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0656,2026-11-15,U261,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0715,2026-11-15,U081,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0734,2026-11-15,U208,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0734,2026-11-15,U208,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0752,2026-11-15,U248,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0752,2026-11-15,U248,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0784,2026-11-15,U209,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0019,2026-11-16,U117,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0114,2026-11-16,U005,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0118,2026-11-16,U316,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0160,2026-11-16,U186,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,partial
+C0160,2026-11-16,U186,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0166,2026-11-16,U017,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,partial
+C0166,2026-11-16,U017,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0187,2026-11-16,U028,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0234,2026-11-16,U018,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0264,2026-11-16,U335,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0319,2026-11-16,U196,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0397,2026-11-16,U045,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0414,2026-11-16,U059,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0414,2026-11-16,U059,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0414,2026-11-16,U059,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0452,2026-11-16,U198,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0484,2026-11-16,U092,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0509,2026-11-16,U080,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,partial
+C0509,2026-11-16,U080,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0509,2026-11-16,U080,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0554,2026-11-16,U183,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0554,2026-11-16,U183,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0578,2026-11-16,U027,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0585,2026-11-16,U225,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0585,2026-11-16,U225,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0597,2026-11-16,U332,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0597,2026-11-16,U332,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0631,2026-11-16,U238,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0674,2026-11-16,U076,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0674,2026-11-16,U076,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0693,2026-11-16,U033,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0693,2026-11-16,U033,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0727,2026-11-16,U294,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,partial
+C0727,2026-11-16,U294,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0731,2026-11-16,U312,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0731,2026-11-16,U312,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0732,2026-11-16,U128,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0739,2026-11-16,U013,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0747,2026-11-16,U279,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0766,2026-11-16,U057,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0026,2026-11-17,U225,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0026,2026-11-17,U225,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0043,2026-11-17,U108,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0048,2026-11-17,U192,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0092,2026-11-17,U089,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0107,2026-11-17,U280,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0113,2026-11-17,U090,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,partial
+C0113,2026-11-17,U090,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,partial
+C0125,2026-11-17,U256,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0200,2026-11-17,U051,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0207,2026-11-17,U041,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0239,2026-11-17,U299,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0279,2026-11-17,U346,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0313,2026-11-17,U044,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0380,2026-11-17,U166,P07,NeuraX Processor,AI Hardware,1,12000,1,12000,0,12000,0,completed
+C0380,2026-11-17,U166,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0407,2026-11-17,U118,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0440,2026-11-17,U144,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0460,2026-11-17,U301,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,partial
+C0460,2026-11-17,U301,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0491,2026-11-17,U342,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0491,2026-11-17,U342,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0495,2026-11-17,U078,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0618,2026-11-17,U161,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,partial
+C0618,2026-11-17,U161,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0618,2026-11-17,U161,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,partial
+C0653,2026-11-17,U237,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0724,2026-11-17,U050,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0004,2026-11-18,U062,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0056,2026-11-18,U221,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0086,2026-11-18,U289,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0165,2026-11-18,U069,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0167,2026-11-18,U120,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0225,2026-11-18,U032,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0233,2026-11-18,U265,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0233,2026-11-18,U265,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0249,2026-11-18,U235,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0267,2026-11-18,U032,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,partial
+C0267,2026-11-18,U032,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,partial
+C0275,2026-11-18,U323,P02,ThunderCore AI GPU,GPUs,1,9500,1,9500,0,9500,0,partial
+C0275,2026-11-18,U323,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,partial
+C0275,2026-11-18,U323,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0294,2026-11-18,U160,P02,ThunderCore AI GPU,GPUs,1,9500,1,9500,0,9500,0,completed
+C0350,2026-11-18,U035,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0350,2026-11-18,U035,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0379,2026-11-18,U224,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0379,2026-11-18,U224,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0387,2026-11-18,U104,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0387,2026-11-18,U104,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0421,2026-11-18,U044,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0425,2026-11-18,U334,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0433,2026-11-18,U314,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0511,2026-11-18,U181,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0511,2026-11-18,U181,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,partial
+C0511,2026-11-18,U181,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0553,2026-11-18,U131,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,partial
+C0553,2026-11-18,U131,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0557,2026-11-18,U059,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0557,2026-11-18,U059,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0609,2026-11-18,U298,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0622,2026-11-18,U068,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0630,2026-11-18,U006,P07,NeuraX Processor,AI Hardware,1,12000,1,12000,0,12000,0,completed
+C0630,2026-11-18,U006,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0651,2026-11-18,U130,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0670,2026-11-18,U084,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0681,2026-11-18,U221,P02,ThunderCore AI GPU,GPUs,1,9500,1,9500,0,9500,0,completed
+C0681,2026-11-18,U221,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0712,2026-11-18,U143,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0775,2026-11-18,U300,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0775,2026-11-18,U300,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0775,2026-11-18,U300,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0779,2026-11-18,U349,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0067,2026-11-19,U010,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0082,2026-11-19,U284,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0082,2026-11-19,U284,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0083,2026-11-19,U017,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0087,2026-11-19,U075,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0088,2026-11-19,U285,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0088,2026-11-19,U285,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0097,2026-11-19,U170,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0137,2026-11-19,U321,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0154,2026-11-19,U188,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0156,2026-11-19,U004,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0175,2026-11-19,U243,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0189,2026-11-19,U345,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0204,2026-11-19,U344,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0247,2026-11-19,U215,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0278,2026-11-19,U089,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0328,2026-11-19,U248,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0328,2026-11-19,U248,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,partial
+C0328,2026-11-19,U248,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0336,2026-11-19,U309,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0336,2026-11-19,U309,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0336,2026-11-19,U309,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0341,2026-11-19,U308,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0396,2026-11-19,U100,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0411,2026-11-19,U094,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0417,2026-11-19,U208,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0538,2026-11-19,U004,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0628,2026-11-19,U204,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0628,2026-11-19,U204,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0628,2026-11-19,U204,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0669,2026-11-19,U179,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0676,2026-11-19,U279,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0705,2026-11-19,U229,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0705,2026-11-19,U229,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0761,2026-11-19,U211,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0761,2026-11-19,U211,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0014,2026-11-20,U318,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0059,2026-11-20,U114,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0141,2026-11-20,U291,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0141,2026-11-20,U291,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0143,2026-11-20,U082,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0285,2026-11-20,U126,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0307,2026-11-20,U179,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0311,2026-11-20,U170,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,partial
+C0311,2026-11-20,U170,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0311,2026-11-20,U170,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0321,2026-11-20,U064,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0321,2026-11-20,U064,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0326,2026-11-20,U049,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0326,2026-11-20,U049,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,partial
+C0326,2026-11-20,U049,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0334,2026-11-20,U283,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0388,2026-11-20,U175,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0389,2026-11-20,U300,P02,ThunderCore AI GPU,GPUs,1,9500,1,9500,0,9500,0,completed
+C0422,2026-11-20,U010,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0443,2026-11-20,U311,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,partial
+C0443,2026-11-20,U311,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0451,2026-11-20,U011,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0476,2026-11-20,U301,P02,ThunderCore AI GPU,GPUs,1,9500,1,9500,0,9500,0,completed
+C0508,2026-11-20,U121,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0521,2026-11-20,U328,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0551,2026-11-20,U272,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0588,2026-11-20,U069,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0588,2026-11-20,U069,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0589,2026-11-20,U224,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0601,2026-11-20,U207,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0675,2026-11-20,U293,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0680,2026-11-20,U058,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0689,2026-11-20,U270,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0689,2026-11-20,U270,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0770,2026-11-20,U031,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0785,2026-11-20,U269,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0786,2026-11-20,U155,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0787,2026-11-20,U197,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0031,2026-11-21,U349,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0032,2026-11-21,U102,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0032,2026-11-21,U102,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0038,2026-11-21,U296,P07,NeuraX Processor,AI Hardware,1,12000,1,12000,0,12000,0,completed
+C0050,2026-11-21,U179,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0050,2026-11-21,U179,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0057,2026-11-21,U045,P07,NeuraX Processor,AI Hardware,1,12000,1,12000,0,12000,0,completed
+C0072,2026-11-21,U170,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0072,2026-11-21,U170,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0130,2026-11-21,U332,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0172,2026-11-21,U330,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0172,2026-11-21,U330,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0178,2026-11-21,U120,P02,ThunderCore AI GPU,GPUs,1,9500,1,9500,0,9500,0,completed
+C0223,2026-11-21,U112,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0250,2026-11-21,U182,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0289,2026-11-21,U215,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0309,2026-11-21,U148,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0370,2026-11-21,U079,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0377,2026-11-21,U228,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0406,2026-11-21,U013,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0463,2026-11-21,U136,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0473,2026-11-21,U129,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0473,2026-11-21,U129,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,partial
+C0473,2026-11-21,U129,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0482,2026-11-21,U022,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0506,2026-11-21,U262,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0516,2026-11-21,U119,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0516,2026-11-21,U119,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0532,2026-11-21,U127,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0532,2026-11-21,U127,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0548,2026-11-21,U119,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0576,2026-11-21,U004,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0576,2026-11-21,U004,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0583,2026-11-21,U116,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0594,2026-11-21,U095,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0627,2026-11-21,U126,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0627,2026-11-21,U126,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0644,2026-11-21,U204,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0672,2026-11-21,U316,P07,NeuraX Processor,AI Hardware,1,12000,1,12000,0,12000,0,completed
+C0690,2026-11-21,U224,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0690,2026-11-21,U224,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0722,2026-11-21,U002,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0726,2026-11-21,U345,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,partial
+C0726,2026-11-21,U345,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0733,2026-11-21,U089,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0015,2026-11-22,U263,P06,CloudSphere Accelerator,Data Center,1,2100,1,2100,0,2100,0,completed
+C0017,2026-11-22,U154,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0073,2026-11-22,U197,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0180,2026-11-22,U102,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0211,2026-11-22,U297,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0240,2026-11-22,U231,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0286,2026-11-22,U299,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0290,2026-11-22,U141,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0348,2026-11-22,U048,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0465,2026-11-22,U191,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0465,2026-11-22,U191,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0510,2026-11-22,U117,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0520,2026-11-22,U021,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0546,2026-11-22,U147,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0546,2026-11-22,U147,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0612,2026-11-22,U111,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0612,2026-11-22,U111,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0615,2026-11-22,U260,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0663,2026-11-22,U327,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0663,2026-11-22,U327,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0694,2026-11-22,U330,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0713,2026-11-22,U346,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0757,2026-11-22,U126,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0795,2026-11-22,U197,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0001,2026-11-23,U210,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0001,2026-11-23,U210,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0007,2026-11-23,U259,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0007,2026-11-23,U259,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,partial
+C0007,2026-11-23,U259,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0011,2026-11-23,U268,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0122,2026-11-23,U115,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0122,2026-11-23,U115,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0151,2026-11-23,U229,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0164,2026-11-23,U052,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0256,2026-11-23,U137,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0260,2026-11-23,U010,P07,NeuraX Processor,AI Hardware,1,12000,1,12000,0,12000,0,completed
+C0331,2026-11-23,U340,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0331,2026-11-23,U340,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0331,2026-11-23,U340,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0338,2026-11-23,U198,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0357,2026-11-23,U340,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0381,2026-11-23,U260,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0393,2026-11-23,U130,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0447,2026-11-23,U109,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0537,2026-11-23,U077,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0537,2026-11-23,U077,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0537,2026-11-23,U077,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0647,2026-11-23,U149,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0685,2026-11-23,U209,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0685,2026-11-23,U209,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0717,2026-11-23,U001,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0745,2026-11-23,U073,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0748,2026-11-23,U037,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0034,2026-11-24,U308,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0061,2026-11-24,U124,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0074,2026-11-24,U146,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,partial
+C0074,2026-11-24,U146,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0115,2026-11-24,U051,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0115,2026-11-24,U051,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0220,2026-11-24,U260,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,partial
+C0220,2026-11-24,U260,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0229,2026-11-24,U039,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0229,2026-11-24,U039,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0236,2026-11-24,U013,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0237,2026-11-24,U329,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0248,2026-11-24,U016,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0295,2026-11-24,U169,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,partial
+C0295,2026-11-24,U169,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,partial
+C0322,2026-11-24,U111,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0335,2026-11-24,U244,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0346,2026-11-24,U237,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0346,2026-11-24,U237,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0347,2026-11-24,U120,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0356,2026-11-24,U242,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0362,2026-11-24,U136,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0372,2026-11-24,U206,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,partial
+C0372,2026-11-24,U206,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0394,2026-11-24,U155,P06,CloudSphere Accelerator,Data Center,1,2100,1,2100,0,2100,0,completed
+C0429,2026-11-24,U348,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0429,2026-11-24,U348,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0439,2026-11-24,U125,P02,ThunderCore AI GPU,GPUs,1,9500,1,9500,0,9500,0,completed
+C0468,2026-11-24,U234,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0485,2026-11-24,U288,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0497,2026-11-24,U034,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0502,2026-11-24,U333,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0515,2026-11-24,U033,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0535,2026-11-24,U183,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0539,2026-11-24,U344,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0543,2026-11-24,U334,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0543,2026-11-24,U334,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0543,2026-11-24,U334,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0568,2026-11-24,U036,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0608,2026-11-24,U095,P07,NeuraX Processor,AI Hardware,1,12000,1,12000,0,12000,0,completed
+C0616,2026-11-24,U248,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0626,2026-11-24,U013,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0638,2026-11-24,U221,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0657,2026-11-24,U319,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0667,2026-11-24,U330,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0683,2026-11-24,U344,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0684,2026-11-24,U280,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0699,2026-11-24,U105,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0699,2026-11-24,U105,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0721,2026-11-24,U108,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0735,2026-11-24,U262,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0765,2026-11-24,U199,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0025,2026-11-25,U128,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0066,2026-11-25,U183,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0066,2026-11-25,U183,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0084,2026-11-25,U014,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0084,2026-11-25,U014,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0089,2026-11-25,U133,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0146,2026-11-25,U244,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0162,2026-11-25,U305,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0205,2026-11-25,U283,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0265,2026-11-25,U287,P07,NeuraX Processor,AI Hardware,1,12000,1,12000,0,12000,0,completed
+C0281,2026-11-25,U046,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0361,2026-11-25,U036,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,partial
+C0361,2026-11-25,U036,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0368,2026-11-25,U268,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,partial
+C0368,2026-11-25,U268,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0410,2026-11-25,U334,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0423,2026-11-25,U114,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0423,2026-11-25,U114,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0459,2026-11-25,U070,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0466,2026-11-25,U204,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0481,2026-11-25,U060,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,partial
+C0481,2026-11-25,U060,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0507,2026-11-25,U144,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0513,2026-11-25,U078,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0534,2026-11-25,U010,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0544,2026-11-25,U231,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0544,2026-11-25,U231,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0587,2026-11-25,U308,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0625,2026-11-25,U199,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0634,2026-11-25,U153,P06,CloudSphere Accelerator,Data Center,1,2100,1,2100,0,2100,0,partial
+C0634,2026-11-25,U153,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0665,2026-11-25,U160,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0711,2026-11-25,U165,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0711,2026-11-25,U165,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0719,2026-11-25,U152,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0723,2026-11-25,U246,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,partial
+C0723,2026-11-25,U246,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,partial
+C0723,2026-11-25,U246,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0760,2026-11-25,U342,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0774,2026-11-25,U348,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0033,2026-11-26,U226,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,partial
+C0033,2026-11-26,U226,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0049,2026-11-26,U111,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0052,2026-11-26,U189,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0070,2026-11-26,U162,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0098,2026-11-26,U158,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0098,2026-11-26,U158,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0133,2026-11-26,U314,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0134,2026-11-26,U234,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0144,2026-11-26,U241,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0144,2026-11-26,U241,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0212,2026-11-26,U081,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,partial
+C0212,2026-11-26,U081,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0316,2026-11-26,U306,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0329,2026-11-26,U214,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0337,2026-11-26,U034,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0360,2026-11-26,U193,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0360,2026-11-26,U193,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0383,2026-11-26,U182,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0385,2026-11-26,U194,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0418,2026-11-26,U269,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0490,2026-11-26,U337,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,partial
+C0490,2026-11-26,U337,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,partial
+C0490,2026-11-26,U337,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0494,2026-11-26,U053,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0504,2026-11-26,U336,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0549,2026-11-26,U163,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0550,2026-11-26,U231,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0558,2026-11-26,U023,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0643,2026-11-26,U238,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0709,2026-11-26,U348,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0738,2026-11-26,U230,P06,CloudSphere Accelerator,Data Center,1,2100,1,2100,0,2100,0,completed
+C0789,2026-11-26,U347,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0023,2026-11-27,U067,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0047,2026-11-27,U086,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0138,2026-11-27,U066,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,partial
+C0138,2026-11-27,U066,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0152,2026-11-27,U081,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0152,2026-11-27,U081,P06,CloudSphere Accelerator,Data Center,1,2100,1,2100,0,2100,0,completed
+C0186,2026-11-27,U270,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0210,2026-11-27,U099,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0314,2026-11-27,U087,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,completed
+C0314,2026-11-27,U087,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0359,2026-11-27,U323,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,partial
+C0359,2026-11-27,U323,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,partial
+C0371,2026-11-27,U186,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0374,2026-11-27,U126,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,partial
+C0374,2026-11-27,U126,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,partial
+C0386,2026-11-27,U037,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0453,2026-11-27,U217,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0461,2026-11-27,U178,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,partial
+C0461,2026-11-27,U178,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0500,2026-11-27,U149,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,partial
+C0500,2026-11-27,U149,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0566,2026-11-27,U008,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0590,2026-11-27,U324,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0592,2026-11-27,U237,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0592,2026-11-27,U237,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0593,2026-11-27,U001,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,partial
+C0593,2026-11-27,U001,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0599,2026-11-27,U029,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0599,2026-11-27,U029,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0624,2026-11-27,U270,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0633,2026-11-27,U229,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0695,2026-11-27,U206,P04,QuantumMind Systems,AI Systems,1,149000,1,149000,0,149000,0,completed
+C0697,2026-11-27,U185,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,partial
+C0697,2026-11-27,U185,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0698,2026-11-27,U312,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0702,2026-11-27,U041,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0702,2026-11-27,U041,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0720,2026-11-27,U278,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0737,2026-11-27,U257,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0778,2026-11-27,U122,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0778,2026-11-27,U122,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0793,2026-11-27,U068,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0005,2026-11-28,U090,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0055,2026-11-28,U053,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0081,2026-11-28,U198,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0128,2026-11-28,U239,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0132,2026-11-28,U094,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0142,2026-11-28,U134,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0142,2026-11-28,U134,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0150,2026-11-28,U290,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0182,2026-11-28,U218,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0191,2026-11-28,U298,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0191,2026-11-28,U298,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0208,2026-11-28,U332,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0208,2026-11-28,U332,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0213,2026-11-28,U344,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0213,2026-11-28,U344,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0330,2026-11-28,U250,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0330,2026-11-28,U250,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,partial
+C0330,2026-11-28,U250,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0369,2026-11-28,U050,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0369,2026-11-28,U050,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0395,2026-11-28,U138,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0527,2026-11-28,U227,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0527,2026-11-28,U227,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0552,2026-11-28,U129,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0586,2026-11-28,U197,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0598,2026-11-28,U084,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0648,2026-11-28,U274,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0648,2026-11-28,U274,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,partial
+C0691,2026-11-28,U042,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0691,2026-11-28,U042,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0708,2026-11-28,U251,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0729,2026-11-28,U031,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0781,2026-11-28,U062,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0012,2026-11-29,U249,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0022,2026-11-29,U266,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0037,2026-11-29,U120,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,partial
+C0037,2026-11-29,U120,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0094,2026-11-29,U285,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,partial
+C0094,2026-11-29,U285,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0127,2026-11-29,U058,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0183,2026-11-29,U145,P01,SpectraForce X Series,GPUs,1,899,1,899,0,899,0,partial
+C0183,2026-11-29,U145,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0214,2026-11-29,U349,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0218,2026-11-29,U244,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,partial
+C0218,2026-11-29,U244,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,partial
+C0218,2026-11-29,U244,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0274,2026-11-29,U104,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0291,2026-11-29,U245,P07,NeuraX Processor,AI Hardware,1,12000,1,12000,0,12000,0,completed
+C0323,2026-11-29,U267,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0342,2026-11-29,U049,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0342,2026-11-29,U049,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0342,2026-11-29,U049,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0351,2026-11-29,U113,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0351,2026-11-29,U113,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,abandoned
+C0378,2026-11-29,U346,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0378,2026-11-29,U346,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0405,2026-11-29,U212,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0413,2026-11-29,U165,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,partial
+C0413,2026-11-29,U165,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0419,2026-11-29,U291,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0426,2026-11-29,U001,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0446,2026-11-29,U235,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0565,2026-11-29,U132,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,partial
+C0565,2026-11-29,U132,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0687,2026-11-29,U159,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0687,2026-11-29,U159,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,partial
+C0687,2026-11-29,U159,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,partial
+C0703,2026-11-29,U170,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0703,2026-11-29,U170,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,partial
+C0750,2026-11-29,U130,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0755,2026-11-29,U111,P10,GameStream X,Consumer Electronics,1,199,1,199,0,199,0,completed
+C0771,2026-11-29,U280,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0002,2026-11-30,U190,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0018,2026-11-30,U130,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,abandoned
+C0071,2026-11-30,U041,P02,ThunderCore AI GPU,GPUs,1,9500,0,9500,1,0,9500,partial
+C0071,2026-11-30,U041,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,partial
+C0071,2026-11-30,U041,P10,GameStream X,Consumer Electronics,1,199,0,199,1,0,199,partial
+C0093,2026-11-30,U165,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0099,2026-11-30,U249,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0103,2026-11-30,U062,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,partial
+C0103,2026-11-30,U062,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,partial
+C0110,2026-11-30,U275,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0131,2026-11-30,U310,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0145,2026-11-30,U202,P01,SpectraForce X Series,GPUs,1,899,0,899,1,0,899,abandoned
+C0168,2026-11-30,U185,P07,NeuraX Processor,AI Hardware,1,12000,0,12000,1,0,12000,abandoned
+C0169,2026-11-30,U278,P04,QuantumMind Systems,AI Systems,1,149000,0,149000,1,0,149000,abandoned
+C0169,2026-11-30,U278,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0174,2026-11-30,U009,P07,NeuraX Processor,AI Hardware,1,12000,1,12000,0,12000,0,completed
+C0195,2026-11-30,U264,P05,EdgeNexus Platform,AI Systems,1,499,0,499,1,0,499,abandoned
+C0222,2026-11-30,U183,P02,ThunderCore AI GPU,GPUs,1,9500,1,9500,0,9500,0,partial
+C0222,2026-11-30,U183,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,partial
+C0246,2026-11-30,U284,P09,FlashCore DRAM,Semiconductors,1,129,0,129,1,0,129,abandoned
+C0280,2026-11-30,U262,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0280,2026-11-30,U262,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0392,2026-11-30,U263,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0401,2026-11-30,U292,P07,NeuraX Processor,AI Hardware,1,12000,1,12000,0,12000,0,completed
+C0524,2026-11-30,U328,P03,NovaCore Vision,GPUs,1,2400,1,2400,0,2400,0,completed
+C0531,2026-11-30,U221,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0559,2026-11-30,U160,P05,EdgeNexus Platform,AI Systems,1,499,1,499,0,499,0,completed
+C0562,2026-11-30,U343,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
+C0582,2026-11-30,U009,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0606,2026-11-30,U074,P09,FlashCore DRAM,Semiconductors,1,129,1,129,0,129,0,completed
+C0611,2026-11-30,U234,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0668,2026-11-30,U218,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0746,2026-11-30,U244,P06,CloudSphere Accelerator,Data Center,1,2100,0,2100,1,0,2100,abandoned
+C0754,2026-11-30,U231,P03,NovaCore Vision,GPUs,1,2400,0,2400,1,0,2400,abandoned
+C0768,2026-11-30,U166,P08,CoreX Pro CPU,Semiconductors,1,389,1,389,0,389,0,completed
+C0799,2026-11-30,U239,P08,CoreX Pro CPU,Semiconductors,1,389,0,389,1,0,389,abandoned
