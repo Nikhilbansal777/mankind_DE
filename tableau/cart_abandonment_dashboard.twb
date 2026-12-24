@@ -1,0 +1,830 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<workbook original-version='18.1' source-build='2024.1.0 (20241.24.0208.0335)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <preferences />
+  <datasources>
+    <datasource caption='cart_data_clean' inline='true' name='federated.cart' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='cart_data_clean' name='textscan.cart'>
+            <connection class='textscan' directory='Data' filename='cart_data_clean.csv' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.cart' name='cart_data_clean.csv' table='[cart_data_clean#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='string' name='cart_id' ordinal='0' />
+              <column datatype='date' name='cart_date' ordinal='1' />
+              <column datatype='string' name='user_id' ordinal='2' />
+              <column datatype='string' name='product_id' ordinal='3' />
+              <column datatype='string' name='product_name' ordinal='4' />
+              <column datatype='string' name='category' ordinal='5' />
+              <column datatype='integer' name='quantity' ordinal='6' />
+              <column datatype='real' name='unit_price' ordinal='7' />
+              <column datatype='integer' name='purchased' ordinal='8' />
+              <column datatype='real' name='line_value' ordinal='9' />
+              <column datatype='integer' name='abandoned' ordinal='10' />
+              <column datatype='real' name='revenue' ordinal='11' />
+              <column datatype='real' name='abandoned_value' ordinal='12' />
+              <column datatype='string' name='cart_status' ordinal='13' />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype='string' name='[cart_id]' role='dimension' type='nominal' />
+      <column datatype='date' name='[cart_date]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[user_id]' role='dimension' type='nominal' />
+      <column datatype='string' name='[product_id]' role='dimension' type='nominal' />
+      <column datatype='string' name='[product_name]' role='dimension' type='nominal' />
+      <column datatype='string' name='[category]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[quantity]' role='measure' type='quantitative' />
+      <column datatype='real' name='[unit_price]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[purchased]' role='measure' type='quantitative' />
+      <column datatype='real' name='[line_value]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[abandoned]' role='measure' type='quantitative' />
+      <column datatype='real' name='[revenue]' role='measure' type='quantitative' />
+      <column datatype='real' name='[abandoned_value]' role='measure' type='quantitative' />
+      <column datatype='string' name='[cart_status]' role='dimension' type='nominal' />
+      <column caption='Item Abandonment Rate' datatype='real' name='[Calculation_ItemAbandonmentRate]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([abandoned]) / COUNT([cart_id])' />
+      </column>
+      <column caption='Conversion Rate' datatype='real' name='[Calculation_ConversionRate]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([purchased]) / COUNT([cart_id])' />
+      </column>
+      <column caption='Total Carts' datatype='real' name='[Calculation_TotalCarts]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNTD([cart_id])' />
+      </column>
+      <column caption='Completed Carts' datatype='real' name='[Calculation_CompletedCarts]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNTD(IF [cart_status] = &quot;completed&quot; THEN [cart_id] END)' />
+      </column>
+      <column caption='Cart Abandonment Rate' datatype='real' name='[Calculation_CartAbandonmentRate]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='1 - [Calculation_CompletedCarts] / [Calculation_TotalCarts]' />
+      </column>
+      <column caption='Revenue Capture Rate' datatype='real' name='[Calculation_RevenueCaptureRate]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([revenue]) / SUM([line_value])' />
+      </column>
+      <column caption='Average Order Value' datatype='real' name='[Calculation_AverageOrderValue]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IF [cart_status] = &quot;completed&quot; THEN [revenue] END) / [Calculation_CompletedCarts]' />
+      </column>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='KPI Cards'>
+      <layout-options>
+        <title><formatted-text><run bold='true' fontcolor='#333333' fontname='Benton Sans Book' fontsize='12'>KPI Cards</run></formatted-text></title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='cart_data_clean' name='federated.cart' />
+          </datasources>
+          <datasource-dependencies datasource='federated.cart'>
+          <column datatype='string' name='[cart_id]' role='dimension' type='nominal' />
+          <column datatype='string' name='[cart_status]' role='dimension' type='nominal' />
+          <column caption='Calculation_CartAbandonmentRate' datatype='real' name='[Calculation_CartAbandonmentRate]' role='measure' type='quantitative' />
+          <column caption='Calculation_CompletedCarts' datatype='real' name='[Calculation_CompletedCarts]' role='measure' type='quantitative' />
+          <column caption='Calculation_TotalCarts' datatype='real' name='[Calculation_TotalCarts]' role='measure' type='quantitative' />
+          <column-instance column='[Calculation_CartAbandonmentRate]' derivation='User' name='[usr:Calculation_CartAbandonmentRate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols>[federated.cart].[usr:Calculation_CartAbandonmentRate:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name='Abandonment by Product'>
+      <layout-options>
+        <title><formatted-text><run bold='true' fontcolor='#333333' fontname='Benton Sans Book' fontsize='12'>Abandonment by Product</run></formatted-text></title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='cart_data_clean' name='federated.cart' />
+          </datasources>
+          <datasource-dependencies datasource='federated.cart'>
+          <column datatype='string' name='[product_name]' role='dimension' type='nominal' />
+          <column datatype='integer' name='[abandoned]' role='measure' type='quantitative' />
+          <column datatype='string' name='[cart_id]' role='dimension' type='nominal' />
+          <column caption='Calculation_ItemAbandonmentRate' datatype='real' name='[Calculation_ItemAbandonmentRate]' role='measure' type='quantitative' />
+          <column-instance column='[product_name]' derivation='None' name='[none:product_name:nk]' pivot='key' type='nominal' />
+          <column-instance column='[Calculation_ItemAbandonmentRate]' derivation='User' name='[usr:Calculation_ItemAbandonmentRate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <sort class='computed' column='[federated.cart].[none:product_name:nk]' direction='DESC' using='[federated.cart].[usr:Calculation_ItemAbandonmentRate:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+          </pane>
+        </panes>
+        <rows>[federated.cart].[none:product_name:nk]</rows>
+        <cols>[federated.cart].[usr:Calculation_ItemAbandonmentRate:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name='Abandonment by Category'>
+      <layout-options>
+        <title><formatted-text><run bold='true' fontcolor='#333333' fontname='Benton Sans Book' fontsize='12'>Abandonment by Category</run></formatted-text></title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='cart_data_clean' name='federated.cart' />
+          </datasources>
+          <datasource-dependencies datasource='federated.cart'>
+          <column datatype='string' name='[category]' role='dimension' type='nominal' />
+          <column datatype='integer' name='[abandoned]' role='measure' type='quantitative' />
+          <column datatype='string' name='[cart_id]' role='dimension' type='nominal' />
+          <column caption='Calculation_ItemAbandonmentRate' datatype='real' name='[Calculation_ItemAbandonmentRate]' role='measure' type='quantitative' />
+          <column-instance column='[category]' derivation='None' name='[none:category:nk]' pivot='key' type='nominal' />
+          <column-instance column='[Calculation_ItemAbandonmentRate]' derivation='User' name='[usr:Calculation_ItemAbandonmentRate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <sort class='computed' column='[federated.cart].[none:category:nk]' direction='DESC' using='[federated.cart].[usr:Calculation_ItemAbandonmentRate:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+          </pane>
+        </panes>
+        <rows>[federated.cart].[none:category:nk]</rows>
+        <cols>[federated.cart].[usr:Calculation_ItemAbandonmentRate:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name='Daily Trend'>
+      <layout-options>
+        <title><formatted-text><run bold='true' fontcolor='#333333' fontname='Benton Sans Book' fontsize='12'>Daily Trend</run></formatted-text></title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='cart_data_clean' name='federated.cart' />
+          </datasources>
+          <datasource-dependencies datasource='federated.cart'>
+          <column datatype='date' name='[cart_date]' role='dimension' type='ordinal' />
+          <column datatype='integer' name='[abandoned]' role='measure' type='quantitative' />
+          <column datatype='string' name='[cart_id]' role='dimension' type='nominal' />
+          <column caption='Calculation_ItemAbandonmentRate' datatype='real' name='[Calculation_ItemAbandonmentRate]' role='measure' type='quantitative' />
+          <column-instance column='[cart_date]' derivation='None' name='[none:cart_date:ok]' pivot='key' type='ordinal' />
+          <column-instance column='[Calculation_ItemAbandonmentRate]' derivation='User' name='[usr:Calculation_ItemAbandonmentRate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Line' />
+          </pane>
+        </panes>
+        <rows>[federated.cart].[usr:Calculation_ItemAbandonmentRate:qk]</rows>
+        <cols>[federated.cart].[none:cart_date:ok]</cols>
+      </table>
+    </worksheet>
+    <worksheet name='Abandoned Value by Product'>
+      <layout-options>
+        <title><formatted-text><run bold='true' fontcolor='#333333' fontname='Benton Sans Book' fontsize='12'>Abandoned Value by Product</run></formatted-text></title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='cart_data_clean' name='federated.cart' />
+          </datasources>
+          <datasource-dependencies datasource='federated.cart'>
+          <column datatype='string' name='[product_name]' role='dimension' type='nominal' />
+          <column datatype='real' name='[abandoned_value]' role='measure' type='quantitative' />
+          <column-instance column='[product_name]' derivation='None' name='[none:product_name:nk]' pivot='key' type='nominal' />
+          <column-instance column='[abandoned_value]' derivation='Sum' name='[sum:abandoned_value:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <sort class='computed' column='[federated.cart].[none:product_name:nk]' direction='DESC' using='[federated.cart].[sum:abandoned_value:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+          </pane>
+        </panes>
+        <rows>[federated.cart].[none:product_name:nk]</rows>
+        <cols>[federated.cart].[sum:abandoned_value:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name='Cart Status Split'>
+      <layout-options>
+        <title><formatted-text><run bold='true' fontcolor='#333333' fontname='Benton Sans Book' fontsize='12'>Cart Status Split</run></formatted-text></title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='cart_data_clean' name='federated.cart' />
+          </datasources>
+          <datasource-dependencies datasource='federated.cart'>
+          <column datatype='string' name='[cart_status]' role='dimension' type='nominal' />
+          <column datatype='string' name='[cart_id]' role='dimension' type='nominal' />
+          <column caption='Calculation_TotalCarts' datatype='real' name='[Calculation_TotalCarts]' role='measure' type='quantitative' />
+          <column-instance column='[cart_status]' derivation='None' name='[none:cart_status:nk]' pivot='key' type='nominal' />
+          <column-instance column='[Calculation_TotalCarts]' derivation='User' name='[usr:Calculation_TotalCarts:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+          </pane>
+        </panes>
+        <rows>[federated.cart].[none:cart_status:nk]</rows>
+        <cols>[federated.cart].[usr:Calculation_TotalCarts:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name='KPI - Cart Abandonment Rate'>
+      <layout-options>
+        <title><formatted-text><run bold='true' fontcolor='#333333' fontname='Benton Sans Book' fontsize='12'>KPI - Cart Abandonment Rate</run></formatted-text></title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='cart_data_clean' name='federated.cart' />
+          </datasources>
+          <datasource-dependencies datasource='federated.cart'>
+          <column datatype='string' name='[cart_id]' role='dimension' type='nominal' />
+          <column datatype='string' name='[cart_status]' role='dimension' type='nominal' />
+          <column caption='Calculation_CartAbandonmentRate' datatype='real' name='[Calculation_CartAbandonmentRate]' role='measure' type='quantitative' />
+          <column caption='Calculation_CompletedCarts' datatype='real' name='[Calculation_CompletedCarts]' role='measure' type='quantitative' />
+          <column caption='Calculation_TotalCarts' datatype='real' name='[Calculation_TotalCarts]' role='measure' type='quantitative' />
+          <column-instance column='[Calculation_CartAbandonmentRate]' derivation='User' name='[usr:Calculation_CartAbandonmentRate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <format attr='mark-labels-show' value='true' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.cart].[usr:Calculation_CartAbandonmentRate:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+    </worksheet>
+    <worksheet name='KPI - Item Abandonment Rate'>
+      <layout-options>
+        <title><formatted-text><run bold='true' fontcolor='#333333' fontname='Benton Sans Book' fontsize='12'>KPI - Item Abandonment Rate</run></formatted-text></title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='cart_data_clean' name='federated.cart' />
+          </datasources>
+          <datasource-dependencies datasource='federated.cart'>
+          <column datatype='integer' name='[abandoned]' role='measure' type='quantitative' />
+          <column datatype='string' name='[cart_id]' role='dimension' type='nominal' />
+          <column caption='Calculation_ItemAbandonmentRate' datatype='real' name='[Calculation_ItemAbandonmentRate]' role='measure' type='quantitative' />
+          <column-instance column='[Calculation_ItemAbandonmentRate]' derivation='User' name='[usr:Calculation_ItemAbandonmentRate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <format attr='mark-labels-show' value='true' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.cart].[usr:Calculation_ItemAbandonmentRate:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+    </worksheet>
+    <worksheet name='KPI - Conversion Rate'>
+      <layout-options>
+        <title><formatted-text><run bold='true' fontcolor='#333333' fontname='Benton Sans Book' fontsize='12'>KPI - Conversion Rate</run></formatted-text></title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='cart_data_clean' name='federated.cart' />
+          </datasources>
+          <datasource-dependencies datasource='federated.cart'>
+          <column datatype='integer' name='[purchased]' role='measure' type='quantitative' />
+          <column datatype='string' name='[cart_id]' role='dimension' type='nominal' />
+          <column caption='Calculation_ConversionRate' datatype='real' name='[Calculation_ConversionRate]' role='measure' type='quantitative' />
+          <column-instance column='[Calculation_ConversionRate]' derivation='User' name='[usr:Calculation_ConversionRate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <format attr='mark-labels-show' value='true' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.cart].[usr:Calculation_ConversionRate:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+    </worksheet>
+    <worksheet name='KPI - Revenue'>
+      <layout-options>
+        <title><formatted-text><run bold='true' fontcolor='#333333' fontname='Benton Sans Book' fontsize='12'>KPI - Revenue</run></formatted-text></title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='cart_data_clean' name='federated.cart' />
+          </datasources>
+          <datasource-dependencies datasource='federated.cart'>
+          <column datatype='real' name='[revenue]' role='measure' type='quantitative' />
+          <column-instance column='[revenue]' derivation='Sum' name='[sum:revenue:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <format attr='mark-labels-show' value='true' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.cart].[sum:revenue:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+    </worksheet>
+    <worksheet name='KPI - Abandoned Value'>
+      <layout-options>
+        <title><formatted-text><run bold='true' fontcolor='#333333' fontname='Benton Sans Book' fontsize='12'>KPI - Abandoned Value</run></formatted-text></title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='cart_data_clean' name='federated.cart' />
+          </datasources>
+          <datasource-dependencies datasource='federated.cart'>
+          <column datatype='real' name='[abandoned_value]' role='measure' type='quantitative' />
+          <column-instance column='[abandoned_value]' derivation='Sum' name='[sum:abandoned_value:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <format attr='mark-labels-show' value='true' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.cart].[sum:abandoned_value:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+    </worksheet>
+    <worksheet name='KPI - Average Order Value'>
+      <layout-options>
+        <title><formatted-text><run bold='true' fontcolor='#333333' fontname='Benton Sans Book' fontsize='12'>KPI - Average Order Value</run></formatted-text></title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='cart_data_clean' name='federated.cart' />
+          </datasources>
+          <datasource-dependencies datasource='federated.cart'>
+          <column datatype='real' name='[revenue]' role='measure' type='quantitative' />
+          <column datatype='string' name='[cart_status]' role='dimension' type='nominal' />
+          <column datatype='string' name='[cart_id]' role='dimension' type='nominal' />
+          <column caption='Calculation_AverageOrderValue' datatype='real' name='[Calculation_AverageOrderValue]' role='measure' type='quantitative' />
+          <column caption='Calculation_CompletedCarts' datatype='real' name='[Calculation_CompletedCarts]' role='measure' type='quantitative' />
+          <column-instance column='[Calculation_AverageOrderValue]' derivation='User' name='[usr:Calculation_AverageOrderValue:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <format attr='mark-labels-show' value='true' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.cart].[usr:Calculation_AverageOrderValue:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name='Cart Abandonment Rate Dashboard'>
+      <style />
+      <size maxheight='900' maxwidth='1400' minheight='900' minwidth='1400' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98000' id='19' param='horz' type-v2='layout-flow' w='98400' x='800' y='1000'>
+            <zone h='98000' id='16' param='vert' type-v2='layout-flow' w='87900' x='800' y='1000'>
+              <zone h='12000' id='17' type-v2='title' w='87900' x='800' y='1000'>
+                <formatted-text><run bold='true' fontcolor='#e15759' fontname='Benton Sans Book' fontsize='48'>Cart Abandonment Dashboard</run></formatted-text>
+              </zone>
+              <zone h='86000' id='14' type-v2='layout-basic' w='87900' x='800' y='13000'>
+                <zone h='42998' id='10' name='Abandonment by Product' show-title='true' w='43950' x='800' y='13000' />
+                <zone h='42998' id='9' name='Daily Trend' show-title='true' w='43950' x='44750' y='13000' />
+                <zone h='43002' id='12' name='Abandonment by Category' show-title='true' w='43950' x='800' y='55998' />
+                <zone h='43002' id='3' name='Abandoned Value by Product' show-title='true' w='43950' x='44750' y='55998' />
+              </zone>
+            </zone>
+            <zone h='98000' id='18' param='vert' type-v2='layout-flow' w='10500' x='88700' y='1000'>
+              <zone h='13500' id='20' name='Abandonment by Category' param='[federated.cart].[none:category:nk]' type-v2='filter' w='10500' x='88700' y='1000' />
+              <zone h='34875' id='21' name='Daily Trend' param='[federated.cart].[none:cart_date:ok]' type-v2='filter' w='10500' x='88700' y='14500' />
+            </zone>
+          </zone>
+        </zone>
+      </zones>
+    </dashboard>
+  </dashboards>
+  <windows>
+    <window class='dashboard' name='Cart Abandonment Rate Dashboard'>
+      <viewpoints>
+        <viewpoint name='KPI Cards'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI - Cart Abandonment Rate'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI - Item Abandonment Rate'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI - Conversion Rate'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI - Revenue'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI - Abandoned Value'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='KPI - Average Order Value'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Abandonment by Product'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Abandonment by Category'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Daily Trend'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Abandoned Value by Product'><zoom type='entire-view' /></viewpoint>
+        <viewpoint name='Cart Status Split'><zoom type='entire-view' /></viewpoint>
+      </viewpoints>
+      <active id='-1' />
+    </window>
+    <window class='worksheet' hidden='true' name='KPI Cards'>
+        <cards>
+          <edge name='left'>
+            <strip size='160'>
+              <card type='pages' />
+              <card type='filters' />
+            </strip>
+          </edge>
+          <edge name='top'>
+            <strip size='22'>
+              <card type='columns' />
+              <card type='rows' />
+            </strip>
+          </edge>
+          <edge name='right'>
+            <strip size='214'>
+              <card type='marks' />
+            </strip>
+          </edge>
+          <edge name='bottom'>
+            <strip size='22'>
+              <card type='data' />
+            </strip>
+          </edge>
+        </cards>
+      <viewpoint><zoom type='entire-view' /></viewpoint>
+    </window>
+    <window class='worksheet' hidden='true' name='Abandonment by Product'>
+        <cards>
+          <edge name='left'>
+            <strip size='160'>
+              <card type='pages' />
+              <card type='filters' />
+            </strip>
+          </edge>
+          <edge name='top'>
+            <strip size='22'>
+              <card type='columns' />
+              <card type='rows' />
+            </strip>
+          </edge>
+          <edge name='right'>
+            <strip size='214'>
+              <card type='marks' />
+            </strip>
+          </edge>
+          <edge name='bottom'>
+            <strip size='22'>
+              <card type='data' />
+            </strip>
+          </edge>
+        </cards>
+      <viewpoint><zoom type='entire-view' /></viewpoint>
+    </window>
+    <window class='worksheet' hidden='true' name='Abandonment by Category'>
+        <cards>
+          <edge name='left'>
+            <strip size='160'>
+              <card type='pages' />
+              <card type='filters' />
+            </strip>
+          </edge>
+          <edge name='top'>
+            <strip size='22'>
+              <card type='columns' />
+              <card type='rows' />
+            </strip>
+          </edge>
+          <edge name='right'>
+            <strip size='214'>
+              <card type='marks' />
+            </strip>
+          </edge>
+          <edge name='bottom'>
+            <strip size='22'>
+              <card type='data' />
+            </strip>
+          </edge>
+        </cards>
+      <viewpoint><zoom type='entire-view' /></viewpoint>
+    </window>
+    <window class='worksheet' hidden='true' name='Daily Trend'>
+        <cards>
+          <edge name='left'>
+            <strip size='160'>
+              <card type='pages' />
+              <card type='filters' />
+            </strip>
+          </edge>
+          <edge name='top'>
+            <strip size='22'>
+              <card type='columns' />
+              <card type='rows' />
+            </strip>
+          </edge>
+          <edge name='right'>
+            <strip size='214'>
+              <card type='marks' />
+            </strip>
+          </edge>
+          <edge name='bottom'>
+            <strip size='22'>
+              <card type='data' />
+            </strip>
+          </edge>
+        </cards>
+      <viewpoint><zoom type='entire-view' /></viewpoint>
+    </window>
+    <window class='worksheet' hidden='true' name='Abandoned Value by Product'>
+        <cards>
+          <edge name='left'>
+            <strip size='160'>
+              <card type='pages' />
+              <card type='filters' />
+            </strip>
+          </edge>
+          <edge name='top'>
+            <strip size='22'>
+              <card type='columns' />
+              <card type='rows' />
+            </strip>
+          </edge>
+          <edge name='right'>
+            <strip size='214'>
+              <card type='marks' />
+            </strip>
+          </edge>
+          <edge name='bottom'>
+            <strip size='22'>
+              <card type='data' />
+            </strip>
+          </edge>
+        </cards>
+      <viewpoint><zoom type='entire-view' /></viewpoint>
+    </window>
+    <window class='worksheet' hidden='true' name='Cart Status Split'>
+        <cards>
+          <edge name='left'>
+            <strip size='160'>
+              <card type='pages' />
+              <card type='filters' />
+            </strip>
+          </edge>
+          <edge name='top'>
+            <strip size='22'>
+              <card type='columns' />
+              <card type='rows' />
+            </strip>
+          </edge>
+          <edge name='right'>
+            <strip size='214'>
+              <card type='marks' />
+            </strip>
+          </edge>
+          <edge name='bottom'>
+            <strip size='22'>
+              <card type='data' />
+            </strip>
+          </edge>
+        </cards>
+      <viewpoint><zoom type='entire-view' /></viewpoint>
+    </window>
+    <window class='worksheet' hidden='true' name='KPI - Cart Abandonment Rate'>
+        <cards>
+          <edge name='left'>
+            <strip size='160'>
+              <card type='pages' />
+              <card type='filters' />
+            </strip>
+          </edge>
+          <edge name='top'>
+            <strip size='22'>
+              <card type='columns' />
+              <card type='rows' />
+            </strip>
+          </edge>
+          <edge name='right'>
+            <strip size='214'>
+              <card type='marks' />
+            </strip>
+          </edge>
+          <edge name='bottom'>
+            <strip size='22'>
+              <card type='data' />
+            </strip>
+          </edge>
+        </cards>
+      <viewpoint><zoom type='entire-view' /></viewpoint>
+    </window>
+    <window class='worksheet' hidden='true' name='KPI - Item Abandonment Rate'>
+        <cards>
+          <edge name='left'>
+            <strip size='160'>
+              <card type='pages' />
+              <card type='filters' />
+            </strip>
+          </edge>
+          <edge name='top'>
+            <strip size='22'>
+              <card type='columns' />
+              <card type='rows' />
+            </strip>
+          </edge>
+          <edge name='right'>
+            <strip size='214'>
+              <card type='marks' />
+            </strip>
+          </edge>
+          <edge name='bottom'>
+            <strip size='22'>
+              <card type='data' />
+            </strip>
+          </edge>
+        </cards>
+      <viewpoint><zoom type='entire-view' /></viewpoint>
+    </window>
+    <window class='worksheet' hidden='true' name='KPI - Conversion Rate'>
+        <cards>
+          <edge name='left'>
+            <strip size='160'>
+              <card type='pages' />
+              <card type='filters' />
+            </strip>
+          </edge>
+          <edge name='top'>
+            <strip size='22'>
+              <card type='columns' />
+              <card type='rows' />
+            </strip>
+          </edge>
+          <edge name='right'>
+            <strip size='214'>
+              <card type='marks' />
+            </strip>
+          </edge>
+          <edge name='bottom'>
+            <strip size='22'>
+              <card type='data' />
+            </strip>
+          </edge>
+        </cards>
+      <viewpoint><zoom type='entire-view' /></viewpoint>
+    </window>
+    <window class='worksheet' hidden='true' name='KPI - Revenue'>
+        <cards>
+          <edge name='left'>
+            <strip size='160'>
+              <card type='pages' />
+              <card type='filters' />
+            </strip>
+          </edge>
+          <edge name='top'>
+            <strip size='22'>
+              <card type='columns' />
+              <card type='rows' />
+            </strip>
+          </edge>
+          <edge name='right'>
+            <strip size='214'>
+              <card type='marks' />
+            </strip>
+          </edge>
+          <edge name='bottom'>
+            <strip size='22'>
+              <card type='data' />
+            </strip>
+          </edge>
+        </cards>
+      <viewpoint><zoom type='entire-view' /></viewpoint>
+    </window>
+    <window class='worksheet' hidden='true' name='KPI - Abandoned Value'>
+        <cards>
+          <edge name='left'>
+            <strip size='160'>
+              <card type='pages' />
+              <card type='filters' />
+            </strip>
+          </edge>
+          <edge name='top'>
+            <strip size='22'>
+              <card type='columns' />
+              <card type='rows' />
+            </strip>
+          </edge>
+          <edge name='right'>
+            <strip size='214'>
+              <card type='marks' />
+            </strip>
+          </edge>
+          <edge name='bottom'>
+            <strip size='22'>
+              <card type='data' />
+            </strip>
+          </edge>
+        </cards>
+      <viewpoint><zoom type='entire-view' /></viewpoint>
+    </window>
+    <window class='worksheet' hidden='true' name='KPI - Average Order Value'>
+        <cards>
+          <edge name='left'>
+            <strip size='160'>
+              <card type='pages' />
+              <card type='filters' />
+            </strip>
+          </edge>
+          <edge name='top'>
+            <strip size='22'>
+              <card type='columns' />
+              <card type='rows' />
+            </strip>
+          </edge>
+          <edge name='right'>
+            <strip size='214'>
+              <card type='marks' />
+            </strip>
+          </edge>
+          <edge name='bottom'>
+            <strip size='22'>
+              <card type='data' />
+            </strip>
+          </edge>
+        </cards>
+      <viewpoint><zoom type='entire-view' /></viewpoint>
+    </window>
+  </windows>
+</workbook>

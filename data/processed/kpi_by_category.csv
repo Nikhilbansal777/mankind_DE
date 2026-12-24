@@ -1,0 +1,7 @@
+category,cart_items,purchased_items,abandoned_items,revenue,abandoned_value,total_value,abandonment_rate_pct,conversion_rate_pct
+Data Center,46,12,34,25200,71400,96600,73.91,26.09
+GPUs,336,93,243,236352,860077,1096429,72.32,27.68
+AI Hardware,46,14,32,168000,384000,552000,69.57,30.43
+AI Systems,137,46,91,468457,5094443,5562900,66.42,33.58
+Consumer Electronics,141,51,90,10149,17910,28059,63.83,36.17
+Semiconductors,397,207,190,46723,47910,94633,47.86,52.14

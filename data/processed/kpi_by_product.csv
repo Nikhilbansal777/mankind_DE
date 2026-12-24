@@ -1,0 +1,11 @@
+product_id,product_name,category,cart_items,purchased_items,abandoned_items,revenue,abandoned_value,total_value,abandonment_rate_pct,conversion_rate_pct
+P04,QuantumMind Systems,AI Systems,37,3,34,447000,5066000,5513000,91.89,8.11
+P02,ThunderCore AI GPU,GPUs,77,12,65,114000,617500,731500,84.42,15.58
+P06,CloudSphere Accelerator,Data Center,46,12,34,25200,71400,96600,73.91,26.09
+P01,SpectraForce X Series,GPUs,171,48,123,43152,110577,153729,71.93,28.07
+P07,NeuraX Processor,AI Hardware,46,14,32,168000,384000,552000,69.57,30.43
+P10,GameStream X,Consumer Electronics,141,51,90,10149,17910,28059,63.83,36.17
+P03,NovaCore Vision,GPUs,88,33,55,79200,132000,211200,62.5,37.5
+P05,EdgeNexus Platform,AI Systems,100,43,57,21457,28443,49900,57.0,43.0
+P08,CoreX Pro CPU,Semiconductors,167,77,90,29953,35010,64963,53.89,46.11
+P09,FlashCore DRAM,Semiconductors,230,130,100,16770,12900,29670,43.48,56.52
