@@ -1,4 +1,4 @@
-name: Daily Redshift PRs
+name: Redshift Schema Creation Automation
 
 on:
   schedule:
