@@ -1,0 +1,20 @@
+name: Redshift Schema Creation Automation
+
+on:
+  schedule:
+    - cron: "0 17 * * 1-5"
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  create-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Open the next Redshift PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 .github/scripts/create_daily_redshift_pr.py
